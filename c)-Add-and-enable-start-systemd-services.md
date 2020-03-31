@@ -70,3 +70,21 @@
 --stop  
 `sudo systemctl stop docker-deluge`  
 --web interface is "http://ip:8112"  
+
+
+#### Bazarr  
+
+`sudo wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-bazarr.service -O /etc/systemd/system/docker-bazarr.service`  
+
+--Set permissions  
+`sudo chmod 644 /etc/systemd/system/docker-bazarr.service`  
+--restart systemd  
+`systemctl daemon-reload`  
+--Enable and Start  
+`sudo systemctl enable docker-bazarr`  
+`sudo systemctl start docker-bazarr`  
+--Check Status:  
+`sudo systemctl status docker-bazarr`  
+--stop  
+`sudo systemctl stop docker-bazarr`  
+--web interface is "http://ip:6767"  
