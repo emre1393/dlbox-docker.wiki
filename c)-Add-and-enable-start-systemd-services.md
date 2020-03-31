@@ -2,7 +2,7 @@
 
 #### Radarr  
 
-`wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-radarr.service -O /etc/systemd/system/docker-radarr.service`  
+`sudo wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-radarr.service -O /etc/systemd/system/docker-radarr.service`  
 
 --Set permissions  
 `sudo chmod 644 /etc/systemd/system/docker-radarr.service`  
@@ -20,7 +20,7 @@
 
 #### Sonarr  
 
-`wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-sonarr.service -O /etc/systemd/system/docker-sonarr.service`  
+`sudo wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-sonarr.service -O /etc/systemd/system/docker-sonarr.service`  
 
 --Set permissions  
 `sudo chmod 644 /etc/systemd/system/docker-sonarr.service`  
@@ -38,7 +38,7 @@
 
 #### Jackett  
 
-`wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-jackett.service -O /etc/systemd/system/docker-jackett.service`  
+`sudo wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-jackett.service -O /etc/systemd/system/docker-jackett.service`  
 
 --Set permissions  
 `sudo chmod 644 /etc/systemd/system/docker-jackett.service`  
@@ -56,7 +56,7 @@
 
 #### Deluge  
 
-`wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-deluge.service -O /etc/systemd/system/docker-deluge.service`  
+`sudo wget https://github.com/emre1393/downloadbox-systemd/raw/master/docker-deluge.service -O /etc/systemd/system/docker-deluge.service`  
 
 --Set permissions  
 `sudo chmod 644 /etc/systemd/system/docker-deluge.service`  
