@@ -9,7 +9,7 @@ Basicly, install nginx from ubuntu repo, put nginx.conf file, get ssl cert with 
 
 --Copy Nginx configuration file to /etc/nginx folder  
 -Open it and replace "yourdomain.com" with your domain name.  
-`sudo wget /etc/nginx/nginx.conf`  
+`sudo cp nginx.conf /etc/nginx/nginx.conf`  
  
 --SSL Init  
 
