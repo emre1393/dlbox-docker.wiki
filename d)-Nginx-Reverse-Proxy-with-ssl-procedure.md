@@ -38,7 +38,7 @@ Basicly, install nginx from ubuntu repo, put nginx.conf file, get ssl cert with 
 
 3.Obtain certificate (replace "yourdomain.com"):  
 
-`certbot certonly --webroot -d yourdomain.com --email info@yourdomain.com -w /var/www/_letsencrypt -n --agree-tos --force-renewal`  
+`sudo certbot certonly --webroot -d yourdomain.com --email info@yourdomain.com -w /var/www/_letsencrypt -n --agree-tos --force-renewal`  
 
 4.Uncomment SSL related directives in configuration:  
 
