@@ -12,6 +12,7 @@ Basicly, install nginx from ubuntu repo, put nginx.conf file, get ssl cert with 
 `wget https://github.com/emre1393/dlbox-docker/raw/master/nginx.conf`  
 `sed -i 's|yourdomain.com|YOURREALDOMAINHERE|g' ./nginx.conf`  
 `sudo cp nginx.conf /etc/nginx/nginx.conf`  
+`wget https://ssl-config.mozilla.org/ffdhe4096.txt -O /etc/nginx/dhparam`  
  
 --SSL Init  
 
