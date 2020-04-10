@@ -7,6 +7,11 @@
 `mkdir dlbox`  
 `cd dlbox`  
 `wget https://github.com/emre1393/dlbox-docker/raw/master/docker-compose.yml -O ./docker-compose.yml`  
+`wget https://github.com/emre1393/dlbox-docker/raw/master/a.env -O ./.env`  
+
+* Edit enviroment file for your needs if you want  
+`sudo nano./.env`  
+* And run docker-compose  
 `docker-compose up -d`  
 
 #### Radarr web interface is "http://ip:7878"  
