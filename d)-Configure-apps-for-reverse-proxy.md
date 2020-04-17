@@ -23,7 +23,7 @@ Radarr, Sonarr and Jackett needs "URL Base" modification to work with reverse pr
 
 ---------------------------------------------------------------------------------------------------------
 #### Bazarr
-* Add "/bazarr" and restart bazarr  
+* Add "/bazarr/" and restart bazarr  
 
 ![bazarr reverse proxy config-1](https://i.imgur.com/LncZgOJ.png)
 ![bazarr reverse proxy config-2](https://i.imgur.com/Vw6cKLL.png)
