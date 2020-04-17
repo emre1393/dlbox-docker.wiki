@@ -10,7 +10,7 @@
 `wget https://github.com/emre1393/dlbox-docker/raw/master/a.env -O ./.env`  
 
 * Edit enviroment file for your needs if you want  
-`sudo nano./.env`  
+`sudo nano ./.env`  
 * And run docker-compose  
 `docker-compose up -d`  
 
