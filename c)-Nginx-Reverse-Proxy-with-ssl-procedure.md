@@ -26,10 +26,10 @@ Basicly, we already have nginx container, get ssl cert with webroot challange an
 
 `sed -i -r 's/#?;#//g' ./nginx/nginx.conf`  
   
-5.Restart NGINX container:  
+3.Restart NGINX container:  
 `docker restart nginx`  
 
-6.Configure Certbot to reload NGINX after success renew:  
+4.Configure Certbot to reload NGINX after success renew:  
 
 `echo -e '#!/bin/bash\ndocker restart nginx' | sudo tee /etc/letsencrypt/renewal-hooks/post/nginx-reload.sh`  
 
