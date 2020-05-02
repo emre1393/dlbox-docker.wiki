@@ -10,6 +10,7 @@
 `wget https://github.com/emre1393/dlbox-docker/raw/master/nginx/nginx.conf -O ./nginx/nginx.conf`  
 `wget https://github.com/emre1393/dlbox-docker/raw/master/docker-compose.yml -O ./docker-compose.yml`  
 `wget https://github.com/emre1393/dlbox-docker/raw/master/a.env -O ./.env`  
+`chown docker:docker -R .*`  
 
 * Edit enviroment file for your needs if you want  
 `sudo nano ./.env`  
