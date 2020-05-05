@@ -13,7 +13,7 @@ Basicly, we already have nginx container, get ssl cert with webroot challange an
 
 1.Obtain certificate (replace "yourdomain.com"):  
 
-`sudo certbot certonly --webroot -d yourdomain.com --email info@yourdomain.com -w ./nginx/_letsencrypt -n --agree-tos --force-renewal`  
+`sudo certbot certonly --webroot -d yourdomain.com --email info@yourdomain.com -w /home/docker/dlbox/nginx/certbot -n --agree-tos --force-renewal`  
 
 2.Uncomment SSL related directives in configuration:  
 
