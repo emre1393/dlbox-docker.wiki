@@ -1,13 +1,6 @@
 Basicly, we already have nginx container, get ssl cert with webroot challange and enable it in nginx.conf file.  
 
  
---SSL Init  
-
--Create a common ACME-challenge directory (for Let's Encrypt):  
-`mkdir -p /var/www/_letsencrypt`  
-`chown www-data /var/www/_letsencrypt`  
-
-
 --Certbot procedure  
 
 0. Install Certbot  
