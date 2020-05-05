@@ -3,7 +3,7 @@
 `sudo apt-get install docker docker-compose`  
 
 ## Download yml file and fire up containers
-
+`cd /home/docker`  
 `mkdir -p dlbox/nginx`  
 `cd dlbox`  
 `wget https://ssl-config.mozilla.org/ffdhe4096.txt -O ./nginx/dhparam.pem`  
